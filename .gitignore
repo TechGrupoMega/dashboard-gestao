@@ -1,0 +1,3 @@
+*.json
+Backend/.env
+frontend/.env
